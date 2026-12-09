@@ -5,8 +5,8 @@ stages:
     deps:
     - path: data/raw/house_prices.csv
       hash: md5
-      md5: 56033209ca588e32bde6947e43ffcaae
-      size: 19077
+      md5: 07eebee7550a8082843c1aee2390cfb2
+      size: 19696
     - path: src/train.py
       hash: md5
       md5: 5a4e0597f2b2a470475dc2f5181ea2dc
@@ -21,9 +21,9 @@ stages:
     outs:
     - path: metrics/metrics.json
       hash: md5
-      md5: 2e4714d18c120e164c71c00824fcdcc8
+      md5: 717371fa0de25fd21fa28c365f7dac3f
       size: 163
     - path: models/model.joblib
       hash: md5
-      md5: 6a3e5afdb9df862acb337f7c403e357e
+      md5: 99485c0fb0b239ce8506314d567be415
       size: 2410211
