@@ -1,0 +1,11 @@
+# MLflow : base de suivi et artefacts (non rendus)
+mlflow.db
+mlartifacts/
+
+# Environnement virtuel
+.venv/
+.venv-1/
+
+# Python
+__pycache__/
+*.pyc
