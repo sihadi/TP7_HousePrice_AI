@@ -1,0 +1,90 @@
+[
+  {
+    "phrase": "Appartement de 90 m², 3 chambres, 2 salles de bain, âgé de 5 ans, à 4 km du centre, quartier Maarif.",
+    "attendu": {
+      "area_m2": 90,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 5,
+      "distance_center_km": 4,
+      "neighborhood": "Maarif"
+    }
+  },
+  {
+    "phrase": "Maison de 150 m² à Sidi Maarouf, 4 chambres, 3 salles de bain, 12 ans, à 9,5 km du centre.",
+    "attendu": {
+      "area_m2": 150,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "age_years": 12,
+      "distance_center_km": 9.5,
+      "neighborhood": "Sidi Maarouf"
+    }
+  },
+  {
+    "phrase": "Je vends un studio de 35 m² à Ain Sebaa avec une chambre et une salle de bain, construit il y a 20 ans, à 11 km du centre.",
+    "attendu": {
+      "area_m2": 35,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "age_years": 20,
+      "distance_center_km": 11,
+      "neighborhood": "Ain Sebaa"
+    }
+  },
+  {
+    "phrase": "Villa de deux cents mètres carrés au quartier Centre, cinq chambres, quatre salles de bain, deux ans, à un kilomètre du centre-ville.",
+    "attendu": {
+      "area_m2": 200,
+      "bedrooms": 5,
+      "bathrooms": 4,
+      "age_years": 2,
+      "distance_center_km": 1,
+      "neighborhood": "Centre"
+    }
+  },
+  {
+    "phrase": "À Maarif, bel appartement : 75 m2, 2 ch., 1 sdb, 8 ans, 3 km du centre.",
+    "attendu": {
+      "area_m2": 75,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "age_years": 8,
+      "distance_center_km": 3,
+      "neighborhood": "Maarif"
+    }
+  },
+  {
+    "phrase": "Appartement neuf (0 an) de 110 m² à Sidi Maarouf, 3 chambres, 2 salles de bain, à 10 km du centre.",
+    "attendu": {
+      "area_m2": 110,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 0,
+      "distance_center_km": 10,
+      "neighborhood": "Sidi Maarouf"
+    }
+  },
+  {
+    "phrase": "Je cherche un appartement de 90 m² avec deux chambres à Maarif.",
+    "attendu": {
+      "area_m2": 90,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "age_years": null,
+      "distance_center_km": null,
+      "neighborhood": "Maarif"
+    }
+  },
+  {
+    "phrase": "Je cherche une grande maison familiale dans un quartier calme.",
+    "attendu": {
+      "area_m2": null,
+      "bedrooms": null,
+      "bathrooms": null,
+      "age_years": null,
+      "distance_center_km": null,
+      "neighborhood": null
+    }
+  }
+]

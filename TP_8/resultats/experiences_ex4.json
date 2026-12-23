@@ -1,0 +1,182 @@
+[
+  {
+    "essai": "ex4_T0_1",
+    "message": "Maison à Maarif, 120 m², 3 chambres, 2 salles de bain, 10 ans, à 5,5 km du centre.",
+    "temperature": 0,
+    "temps_s": 7.27,
+    "json_brut": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+    "valide": {
+      "area_m2": 120.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 10.0,
+      "distance_center_km": 5.5,
+      "neighborhood": "Maarif"
+    },
+    "manquants": [],
+    "conforme_reference": true,
+    "prix_mad": 1778668.57
+  },
+  {
+    "essai": "ex4_T0_2",
+    "message": "Maison à Maarif, 120 m², 3 chambres, 2 salles de bain, 10 ans, à 5,5 km du centre.",
+    "temperature": 0,
+    "temps_s": 7.51,
+    "json_brut": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+    "valide": {
+      "area_m2": 120.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 10.0,
+      "distance_center_km": 5.5,
+      "neighborhood": "Maarif"
+    },
+    "manquants": [],
+    "conforme_reference": true,
+    "prix_mad": 1778668.57
+  },
+  {
+    "essai": "ex4_T0_3",
+    "message": "Maison à Maarif, 120 m², 3 chambres, 2 salles de bain, 10 ans, à 5,5 km du centre.",
+    "temperature": 0,
+    "temps_s": 7.5,
+    "json_brut": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+    "valide": {
+      "area_m2": 120.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 10.0,
+      "distance_center_km": 5.5,
+      "neighborhood": "Maarif"
+    },
+    "manquants": [],
+    "conforme_reference": true,
+    "prix_mad": 1778668.57
+  },
+  {
+    "essai": "ex4_T0_4",
+    "message": "Maison à Maarif, 120 m², 3 chambres, 2 salles de bain, 10 ans, à 5,5 km du centre.",
+    "temperature": 0,
+    "temps_s": 6.92,
+    "json_brut": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+    "valide": {
+      "area_m2": 120.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 10.0,
+      "distance_center_km": 5.5,
+      "neighborhood": "Maarif"
+    },
+    "manquants": [],
+    "conforme_reference": true,
+    "prix_mad": 1778668.57
+  },
+  {
+    "essai": "ex4_T0_5",
+    "message": "Maison à Maarif, 120 m², 3 chambres, 2 salles de bain, 10 ans, à 5,5 km du centre.",
+    "temperature": 0,
+    "temps_s": 7.56,
+    "json_brut": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+    "valide": {
+      "area_m2": 120.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 10.0,
+      "distance_center_km": 5.5,
+      "neighborhood": "Maarif"
+    },
+    "manquants": [],
+    "conforme_reference": true,
+    "prix_mad": 1778668.57
+  },
+  {
+    "essai": "ex4_T1_1",
+    "message": "Maison à Maarif, 120 m², 3 chambres, 2 salles de bain, 10 ans, à 5,5 km du centre.",
+    "temperature": 1,
+    "temps_s": 7.64,
+    "json_brut": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+    "valide": {
+      "area_m2": 120.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 10.0,
+      "distance_center_km": 5.5,
+      "neighborhood": "Maarif"
+    },
+    "manquants": [],
+    "conforme_reference": true,
+    "prix_mad": 1778668.57
+  },
+  {
+    "essai": "ex4_T1_2",
+    "message": "Maison à Maarif, 120 m², 3 chambres, 2 salles de bain, 10 ans, à 5,5 km du centre.",
+    "temperature": 1,
+    "temps_s": 7.35,
+    "json_brut": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+    "valide": {
+      "area_m2": 120.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 10.0,
+      "distance_center_km": 5.5,
+      "neighborhood": "Maarif"
+    },
+    "manquants": [],
+    "conforme_reference": true,
+    "prix_mad": 1778668.57
+  },
+  {
+    "essai": "ex4_T1_3",
+    "message": "Maison à Maarif, 120 m², 3 chambres, 2 salles de bain, 10 ans, à 5,5 km du centre.",
+    "temperature": 1,
+    "temps_s": 7.62,
+    "json_brut": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Marai\"\n}",
+    "valide": {
+      "area_m2": 120.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 10.0,
+      "distance_center_km": 5.5,
+      "neighborhood": "Marai"
+    },
+    "manquants": [],
+    "conforme_reference": false,
+    "prix_mad": 1797816.45
+  },
+  {
+    "essai": "ex4_T1_4",
+    "message": "Maison à Maarif, 120 m², 3 chambres, 2 salles de bain, 10 ans, à 5,5 km du centre.",
+    "temperature": 1,
+    "temps_s": 7.06,
+    "json_brut": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+    "valide": {
+      "area_m2": 120.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 10.0,
+      "distance_center_km": 5.5,
+      "neighborhood": "Maarif"
+    },
+    "manquants": [],
+    "conforme_reference": true,
+    "prix_mad": 1778668.57
+  },
+  {
+    "essai": "ex4_T1_5",
+    "message": "Maison à Maarif, 120 m², 3 chambres, 2 salles de bain, 10 ans, à 5,5 km du centre.",
+    "temperature": 1,
+    "temps_s": 8.12,
+    "json_brut": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+    "valide": {
+      "area_m2": 120.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 10.0,
+      "distance_center_km": 5.5,
+      "neighborhood": "Maarif"
+    },
+    "manquants": [],
+    "conforme_reference": true,
+    "prix_mad": 1778668.57
+  }
+]

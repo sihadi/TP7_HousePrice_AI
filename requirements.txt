@@ -5,3 +5,10 @@ mlflow
 dvc
 pyyaml
 joblib
+requests
+pydantic
+fastapi
+uvicorn
+pytest
+ruff
+httpx

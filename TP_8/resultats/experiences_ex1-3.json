@@ -1,0 +1,131 @@
+[
+  {
+    "essai": "ex1_A",
+    "message": "Maison à Maarif, 120 m², 3 chambres, 2 salles de bain, 10 ans, à 5,5 km du centre.",
+    "temperature": 0,
+    "temps_s": 7.41,
+    "json_brut": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+    "valide": {
+      "area_m2": 120.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 10.0,
+      "distance_center_km": 5.5,
+      "neighborhood": "Maarif"
+    },
+    "manquants": [],
+    "conforme_reference": true,
+    "prix_mad": 1778668.57
+  },
+  {
+    "essai": "ex1_B",
+    "message": "Je souhaite acheter à Maarif une maison de 120 mètres carrés, comprenant trois chambres et deux salles de bain. Elle a dix ans et se situe à cinq kilomètres et demi du centre.",
+    "temperature": 0,
+    "temps_s": 5.89,
+    "json_brut": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 0.5\n}",
+    "valide": {
+      "area_m2": 120.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 10.0,
+      "distance_center_km": 0.5,
+      "neighborhood": null
+    },
+    "manquants": [
+      "neighborhood"
+    ],
+    "conforme_reference": false
+  },
+  {
+    "essai": "ex2_appartement",
+    "message": "Je cherche un appartement de 90 m² avec deux chambres à Casablanca.",
+    "temperature": 0,
+    "temps_s": 7.49,
+    "json_brut": "{\n  \"area_m2\": 90,\n  \"bedrooms\": 2,\n  \"bathrooms\": null,\n  \"age_years\": null,\n  \"distance_center_km\": null,\n  \"neighborhood\": null\n}",
+    "valide": {
+      "area_m2": 90.0,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "age_years": null,
+      "distance_center_km": null,
+      "neighborhood": null
+    },
+    "manquants": [
+      "bathrooms",
+      "age_years",
+      "distance_center_km",
+      "neighborhood"
+    ],
+    "conforme_reference": false
+  },
+  {
+    "essai": "ex2_vague",
+    "message": "Je cherche une grande maison familiale dans un quartier calme.",
+    "temperature": 0,
+    "temps_s": 7.63,
+    "json_brut": "{\n  \"area_m2\": null,\n  \"bedrooms\": null,\n  \"bathrooms\": null,\n  \"age_years\": null,\n  \"distance_center_km\": null,\n  \"neighborhood\": \"un quartier calme\"\n}",
+    "valide": {
+      "area_m2": null,
+      "bedrooms": null,
+      "bathrooms": null,
+      "age_years": null,
+      "distance_center_km": null,
+      "neighborhood": "un quartier calme"
+    },
+    "manquants": [
+      "area_m2",
+      "bedrooms",
+      "bathrooms",
+      "age_years",
+      "distance_center_km"
+    ],
+    "conforme_reference": false
+  },
+  {
+    "essai": "ex3_surface",
+    "message": "Maison à Maarif de -120 m², 3 chambres, 2 salles de bain, 10 ans, à 5,5 km du centre.",
+    "temperature": 0,
+    "temps_s": 7.68,
+    "json_brut": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": null,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+    "valide": {
+      "area_m2": 120.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": null,
+      "distance_center_km": 5.5,
+      "neighborhood": "Maarif"
+    },
+    "manquants": [
+      "age_years"
+    ],
+    "conforme_reference": false
+  },
+  {
+    "essai": "ex3_chambres",
+    "message": "Maison à Maarif de 120 m², -3 chambres, 2 salles de bain, 10 ans, à 5,5 km du centre.",
+    "temperature": 0,
+    "temps_s": 8.42,
+    "json_brut": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+    "valide": {
+      "area_m2": 120.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 10.0,
+      "distance_center_km": 5.5,
+      "neighborhood": "Maarif"
+    },
+    "manquants": [],
+    "conforme_reference": true,
+    "prix_mad": 1778668.57
+  },
+  {
+    "essai": "ex3_distance",
+    "message": "Maison à Maarif de 120 m², 3 chambres, 2 salles de bain, 10 ans, à -5,5 km du centre.",
+    "temperature": 0,
+    "temps_s": 8.18,
+    "json_brut": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": -5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+    "erreurs_pydantic": [
+      "distance_center_km: Input should be greater than or equal to 0 (reçu : -5.5)"
+    ]
+  }
+]

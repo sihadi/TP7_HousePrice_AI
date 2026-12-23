@@ -1,0 +1,5 @@
+# Tests et qualité du code.
+-r requirements-app.txt
+pytest
+ruff
+httpx

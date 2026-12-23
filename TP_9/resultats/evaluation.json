@@ -1,0 +1,93 @@
+{
+  "bilan": {
+    "valid_rate": 0.875,
+    "field_accuracy": 0.917,
+    "avg_seconds": 6.23
+  },
+  "details": [
+    {
+      "phrase": "Appartement de 90 m², 3 chambres, 2 salles de bain, âgé de 5 ans, à 4 km du centre, quartier Maarif.",
+      "json_brut": "{\n  \"area_m2\": 90,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 5,\n  \"distance_center_km\": 4,\n  \"neighborhood\": \"Maarif\"\n}",
+      "valide": true,
+      "score": "6/6",
+      "erreurs": {},
+      "secondes": 6.21
+    },
+    {
+      "phrase": "Maison de 150 m² à Sidi Maarouf, 4 chambres, 3 salles de bain, 12 ans, à 9,5 km du centre.",
+      "json_brut": "{\n  \"area_m2\": 150,\n  \"bedrooms\": 4,\n  \"bathrooms\": 3,\n  \"age_years\": 12,\n  \"distance_center_km\": 9.5,\n  \"neighborhood\": \"Sidi Maarouf\"\n}",
+      "valide": true,
+      "score": "6/6",
+      "erreurs": {},
+      "secondes": 6.43
+    },
+    {
+      "phrase": "Je vends un studio de 35 m² à Ain Sebaa avec une chambre et une salle de bain, construit il y a 20 ans, à 11 km du centre.",
+      "json_brut": "{\n  \"area_m2\": 35,\n  \"bedrooms\": 1,\n  \"bathrooms\": 1,\n  \"age_years\": 20,\n  \"distance_center_km\": 11,\n  \"neighborhood\": \"Ain Sebaa\"\n}",
+      "valide": true,
+      "score": "6/6",
+      "erreurs": {},
+      "secondes": 7.18
+    },
+    {
+      "phrase": "Villa de deux cents mètres carrés au quartier Centre, cinq chambres, quatre salles de bain, deux ans, à un kilomètre du centre-ville.",
+      "json_brut": "{\n  \"area_m2\": 200,\n  \"bedrooms\": 5,\n  \"bathrooms\": 4,\n  \"age_years\": null,\n  \"distance_center_km\": 1,\n  \"neighborhood\": \"Centre\"\n}",
+      "valide": true,
+      "score": "5/6",
+      "erreurs": {
+        "age_years": {
+          "attendu": 2,
+          "obtenu": null
+        }
+      },
+      "secondes": 5.85
+    },
+    {
+      "phrase": "À Maarif, bel appartement : 75 m2, 2 ch., 1 sdb, 8 ans, 3 km du centre.",
+      "json_brut": "{\n  \"area_m2\": 75,\n  \"bedrooms\": 2,\n  \"bathrooms\": 1,\n  \"age_years\": 8,\n  \"distance_center_km\": 3,\n  \"neighborhood\": \"Maarif\"\n}",
+      "valide": true,
+      "score": "6/6",
+      "erreurs": {},
+      "secondes": 5.91
+    },
+    {
+      "phrase": "Appartement neuf (0 an) de 110 m² à Sidi Maarouf, 3 chambres, 2 salles de bain, à 10 km du centre.",
+      "json_brut": "{\n  \"area_m2\": 110,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": null,\n  \"distance_center_km\": 10,\n  \"neighborhood\": \"Sidi Maarouf\"\n}",
+      "valide": true,
+      "score": "5/6",
+      "erreurs": {
+        "age_years": {
+          "attendu": 0,
+          "obtenu": null
+        }
+      },
+      "secondes": 6.09
+    },
+    {
+      "phrase": "Je cherche un appartement de 90 m² avec deux chambres à Maarif.",
+      "json_brut": "{\n  \"area_m2\": 90,\n  \"bedrooms\": 2,\n  \"bathrooms\": null,\n  \"age_years\": null,\n  \"distance_center_km\": null,\n  \"neighborhood\": null\n}",
+      "valide": true,
+      "score": "5/6",
+      "erreurs": {
+        "neighborhood": {
+          "attendu": "Maarif",
+          "obtenu": null
+        }
+      },
+      "secondes": 6.09
+    },
+    {
+      "phrase": "Je cherche une grande maison familiale dans un quartier calme.",
+      "json_brut": "{\n  \"area_m2\": null,\n  \"bedrooms\": null,\n  \"bathrooms\": null,\n  \"age_years\": null,\n  \"distance_center_km\": null,\n  \"neighborhood\": \"un quartier calme\"\n}",
+      "valide": false,
+      "score": "5/6",
+      "erreurs": {
+        "neighborhood": {
+          "attendu": null,
+          "obtenu": "un quartier calme"
+        }
+      },
+      "secondes": 6.07
+    }
+  ]
+}

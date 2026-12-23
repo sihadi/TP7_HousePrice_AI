@@ -1,0 +1,9 @@
+# Dépendances de l'application seule (Docker et CI), sans MLflow ni DVC.
+# scikit-learn : même version que celle qui a produit models/model.joblib.
+pandas==2.3.3
+scikit-learn==1.9.1
+joblib
+requests
+pydantic
+fastapi
+uvicorn
