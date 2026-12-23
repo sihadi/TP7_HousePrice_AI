@@ -14,8 +14,8 @@
 | `field_accuracy` | 0,917 (44 champs sur 48) |
 | `avg_seconds` | 6,23 s par description |
 | API | `/health` et `/estimate` fonctionnent |
-| Docker | `Dockerfile` écrit, conteneur pas encore testé |
-| GitHub Actions | Workflow écrit, pas encore exécuté sur GitHub |
+| Docker | Image construite, conteneur testé avec une estimation réelle |
+| GitHub Actions | Workflow réussi (vert) : 14 tests réussis, 2 ignorés |
 
 ## 2. Fichiers ajoutés
 
@@ -148,7 +148,9 @@ docker run -d --name housepriceai -p 8001:8000 -v "${PWD}/models:/srv/models:ro"
 
 Le port 8001 du PC est utilisé car le port 8000 est déjà pris par un autre projet.
 
-**État :** les dépendances s'installent dans l'image, mais l'export final n'était pas terminé à la rédaction. Le conteneur n'a donc pas encore été testé.
+Le conteneur répond sur `/health` et estime le même appartement à 1 276 743,10 MAD, comme l'API lancée sans Docker. Il joint donc bien Ollama sur le PC.
+
+![Conteneur Docker en fonctionnement](captures/capture_8_docker.png)
 
 **À quoi sert `/health` ?**
 À savoir si le service est démarré et répond, sans lancer d'estimation. C'est un *smoke test*, utilisable par un outil de surveillance. Il ne prouve pas que Qwen répond correctement.
@@ -168,9 +170,13 @@ Le workflow `.github/workflows/ci.yml` exécute ces étapes sur une machine Ubun
 3. lancer `ruff check app tests` ;
 4. lancer `python -m pytest -v`.
 
-Le modèle est géré par DVC et n'est pas dans Git. Sur GitHub, les deux tests qui en dépendent seront donc SKIPPED, comme dans la capture de l'étape 1.
+Le modèle est géré par DVC et n'est pas dans Git. Sur GitHub, les deux tests qui en dépendent sont donc SKIPPED, comme dans la capture de l'étape 1.
 
-**État :** le workflow n'a pas encore été envoyé sur GitHub. Ses deux contrôles ont été exécutés localement avec succès.
+Le premier envoi sur `master` a déclenché le workflow. Il a réussi en 39 secondes : Ruff ne signale rien, 14 tests réussissent et 2 sont ignorés.
+
+![Workflow réussi dans l'onglet Actions](captures/capture_7_github_actions.png)
+
+Lien : https://github.com/sihadi/TP7_HousePrice_AI/actions/runs/51420637448
 
 **Qu'est-ce qui déclenche le workflow ?**
 Un `push` ou une `pull request`, comme indiqué dans la section `on:` du fichier.
@@ -183,6 +189,6 @@ Non. Elle utilise un faux LLM : elle vérifie notre code. La qualité de Qwen se
 
 ## 8. Conclusion
 
-Les trois contrôles se complètent : Pytest vérifie le code, le jeu d'évaluation mesure Qwen, et la CI est prévue pour relancer les vérifications à chaque envoi. La règle sur les quartiers bloque une erreur qui faussait le prix sans avertissement.
+Les trois contrôles se complètent : Pytest vérifie le code, le jeu d'évaluation mesure Qwen, et la CI relance les vérifications à chaque envoi. La règle sur les quartiers bloque une erreur qui faussait le prix sans avertissement.
 
 Il reste une limite : une valeur plausible mais fausse, comme 0,5 km au lieu de 5,5 km, passe tous les contrôles. Afficher les caractéristiques extraites permet à l'utilisateur de la repérer.
